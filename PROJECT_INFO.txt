@@ -1,0 +1,5 @@
+ZIMMATI - Android Java Debt Ledger
+Package: com.tai.zimma
+Application ID: com.tai.zimma
+Offline local SQLite app. No Firebase / no email / no Internet permission.
+Read README_AR.md for Arabic setup and feature notes.
